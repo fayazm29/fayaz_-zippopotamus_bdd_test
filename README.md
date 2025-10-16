@@ -1,4 +1,4 @@
-# 🧭 Zippopotam.us API Test Suite (pytest-bdd)
+# Zippopotam.us API Test Suite (pytest-bdd)
 
 ## Overview
 This repository contains a **Behavior-Driven Development (BDD)** test suite built using **pytest-bdd** to validate the [Zippopotam.us](https://api.zippopotam.us) REST API.
@@ -12,7 +12,9 @@ The framework is modular, lightweight, and ready for integration with CI pipelin
 
 ---
 
-## 🧩 Project Structure
+## Project Structure
+
+```
 zippopotamus_bdd_test/
 ├── features/
 │   └── postcode_lookup.feature
@@ -23,36 +25,43 @@ zippopotamus_bdd_test/
 ├── .env.example
 ├── requirements.txt
 └── pytest.ini
-
+```
 ---
 
-## ⚙️ Setup Instructions
+
+## Setup Instructions
 
 1. **Clone the repository**
-   ```bash
+   ```
    git clone https://github.com/fayazm29/fayaz_-zippopotamus_bdd_test.git
    cd zippopotamus_bdd_test
-   
+   ```
 
 2. **Create a virtual environment (recommended)**
    
-python -m venv venv
-source venv/bin/activate  # macOS/Linux
-venv\Scripts\activate     # Windows
+    ```
+    python -m venv venv
+    source venv/bin/activate  # macOS/Linux
+    venv\Scripts\activate     # Windows
+    ```
 
+3. **Install dependencies**
 
-3.**Install dependencies**
-pip install -r requirements.txt
-
+    ```
+    pip install -r requirements.txt
+    ```
 
 4.	**Setup environment variables**
-	•	Copy the example file and rename it to .env:
-BASE_URL="https://api.zippopotam.us"
 
-**Run Tests Locally**
-    
+	•   Copy the example file and rename it to .env:
+
+        BASE_URL="https://api.zippopotam.us"
+
+
+5. **Run Tests Locally**
+    ```
     pytest
-
+    ```
 
 **Tech Stack**
 
